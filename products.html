@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Logistico — Блог / Продукты</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar is-spaced is-light" role="navigation" aria-label="main navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item" href="index.html" aria-label="Logistico home">
+          <div>
+            <span class="has-text-weight-semibold is-size-5">Logistico</span>
+            <div class="is-size-7 has-text-grey">GLOBAL LOGISTICS SOLUTIONS</div>
+          </div>
+        </a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navBlog">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="navBlog" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html"><i class="fas fa-home mr-2"></i>Главная</a>
+          <a class="navbar-item" href="about.html"><i class="fas fa-building mr-2"></i>О компании</a>
+          <a class="navbar-item" href="team.html"><i class="fas fa-users mr-2"></i>Команда</a>
+          <a class="navbar-item is-active" href="products.html"><i class="fas fa-box-open mr-2"></i>Товары</a>
+          <a class="navbar-item" href="contact.html"><i class="fas fa-envelope mr-2"></i>Контакты</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page header -->
+  <section class="hero is-info is-bold">
+    <div class="hero-body">
+      <div class="container has-text-centered">
+        <h1 class="title">Актуальные решения, новинки и сервисы от Logistico</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabs for categories -->
+  <div class="tabs is-centered is-boxed mt-4">
+    <ul>
+      <li class="is-active"><a>Все</a></li>
+      <li><a>Новости</a></li>
+      <li><a>Услуги</a></li>
+      <li><a>Технологии</a></li>
+      <li><a>Кейсы клиентов</a></li>
+    </ul>
+  </div>
+
+  <!-- Blog Section -->
+  <section class="section">
+    <div class="container">
+      <div class="columns is-multiline">
+
+        <!-- Карточка 1 -->
+        <div class="column is-one-third">
+          <div class="card is-hoverable">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="Атвопарк.jpg" alt="Автопарк">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">Автопарк — новые модели</p>
+              <p class="content">Описание предложения в несколько строк — placeholder.</p>
+              <span class="tag is-info">Услуга</span>
+              <p class="is-size-7 has-text-grey mt-2">Опубликовано: 12.11.2025</p>
+            </div>
+            <footer class="card-footer">
+              <a href="#" class="card-footer-item">Подробнее</a>
+              <a href="contact.html" class="card-footer-item">Заказать</a>
+            </footer>
+          </div>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="column is-one-third">
+          <div class="card is-hoverable">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="warehouse.jpg" alt="Складская автоматизация">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">Складская автоматизация</p>
+              <p class="content">Короткое описание системы хранения и обработки грузов.</p>
+              <span class="tag is-success">Новинка</span>
+              <p class="is-size-7 has-text-grey mt-2">Опубликовано: 10.11.2025</p>
+            </div>
+            <footer class="card-footer">
+              <a href="#" class="card-footer-item">Подробнее</a>
+              <a href="contact.html" class="card-footer-item">Заказать</a>
+            </footer>
+          </div>
+        </div>
+
+        <!-- Карточка 3 -->
+        <div class="column is-one-third">
+          <div class="card is-hoverable">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="Трекер.webp" alt="Трекинг">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">Трекинг в реальном времени</p>
+              <p class="content">Набор инструментов для отслеживания и уведомлений.</p>
+              <span class="tag is-warning">Технологии</span>
+              <p class="is-size-7 has-text-grey mt-2">Опубликовано: 09.11.2025</p>
+            </div>
+            <footer class="card-footer">
+              <a href="#" class="card-footer-item">Подробнее</a>
+              <a href="contact.html" class="card-footer-item">Заказать</a>
+            </footer>
+          </div>
+        </div>
+
+        <!-- Карточка 4 -->
+        <div class="column is-one-third">
+          <div class="card is-hoverable">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="Морские перевозки.jpg" alt="Морские решения">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">Морские решения</p>
+              <p class="content">Экономичные маршруты для контейнерных перевозок.</p>
+              <span class="tag is-info">Услуга</span>
+              <p class="is-size-7 has-text-grey mt-2">Опубликовано: 08.11.2025</p>
+            </div>
+            <footer class="card-footer">
+              <a href="#" class="card-footer-item">Подробнее</a>
+              <a href="contact.html" class="card-footer-item">Заказать</a>
+            </footer>
+          </div>
+        </div>
+
+        <!-- Карточка 5 -->
+        <div class="column is-one-third">
+          <div class="card is-hoverable">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="таможенное сопровождение.jpg" alt="Таможенное сопровождение">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">Таможенное сопровождение</p>
+              <p class="content">Полный комплекс услуг по оформлению грузов.</p>
+              <span class="tag is-danger">Документы</span>
+              <p class="is-size-7 has-text-grey mt-2">Опубликовано: 07.11.2025</p>
+            </div>
+            <footer class="card-footer">
+              <a href="#" class="card-footer-item">Подробнее</a>
+              <a href="contact.html" class="card-footer-item">Заказать</a>
+            </footer>
+          </div>
+        </div>
+
+        <!-- Карточка 6 -->
+        <div class="column is-one-third">
+          <div class="card is-hoverable">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="экспресс доставка.jpg" alt="Экспресс-доставка">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">Экспресс-доставка</p>
+              <p class="content">Ускоренная перевозка по городу и международные маршруты.</p>
+              <span class="tag is-success">Популярное</span>
+              <p class="is-size-7 has-text-grey mt-2">Опубликовано: 06.11.2025</p>
+            </div>
+            <footer class="card-footer">
+              <a href="#" class="card-footer-item">Подробнее</a>
+              <a href="contact.html" class="card-footer-item">Заказать</a>
+            </footer>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CTA buttons -->
+      <div class="has-text-centered mt-6">
+        <a class="button is-warning is-medium" href="contact.html">
+          <span class="icon"><i class="fas fa-phone"></i></span>
+          <span>Связаться с нами</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer has-background-dark has-text-light">
+    <div class="content has-text-centered">
+      <p><strong>Logistico</strong> © 2025 — все права защищены</p>
+      <p>
+        <span class="icon"><i class="fas fa-envelope"></i></span> info@logistico.com
+        &nbsp;&nbsp;
+        <span class="icon"><i class="fas fa-phone"></i></span> +7 (707) 988-89-59
+      </p>
+      <p>
+        <a class="icon has-text-light" href="#"><i class="fab fa-facebook"></i></a>
+        <a class="icon has-text-light" href="#"><i class="fab fa-instagram"></i></a>
+        <a class="icon has-text-light" href="#"><i class="fab fa-linkedin"></i></a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Burger Menu Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const burger = document.querySelector('.navbar-burger');
+      if (burger) {
+        const menu = document.getElementById(burger.dataset.target);
+        burger.addEventListener('click', () => {
+          burger.classList.toggle('is-active');
+          if (menu) menu.classList.toggle('is-active');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
